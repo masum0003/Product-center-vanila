@@ -1,0 +1,67 @@
+[
+  {
+    "id": 1,
+    "title": "Vintage Leica M3 Camera",
+    "description": "Classic 35mm rangefinder camera in excellent condition.",
+    "currentBDPrice": 1500,
+    "timeLeft": "2 Days left",
+    "bidsCount": 8,
+    "image": "https://i.ibb.co.com/Gg8MzwF/Bid1-min.png"
+  },
+  {
+    "id": 2,
+    "title": "1965 Gibson SG Standard Electric Guitar",
+    "description": "Original 1965 Gibson SG with aged finish and vintage tone.",
+    "currentBDPrice": 3200,
+    "timeLeft": "2 Days left",
+    "bidsCount": 15,
+    "image": "https://i.ibb.co.com/wZpdjxBk/Bid2-min.png"
+  },
+  {
+    "id": 3,
+    "title": "Original Apple Macintosh 128K (1984)",
+    "description": "Working Macintosh 128K — iconic piece of computing history.",
+    "currentBDPrice": 4500,
+    "timeLeft": "2 Days left",
+    "bidsCount": 22,
+    "image": "https://i.ibb.co.com/679RSYHv/Bid3-min.png"
+  },
+  {
+    "id": 4,
+    "title": "Rolex Submariner 16610",
+    "description": "Stainless steel Rolex Submariner reference 16610 with original bracelet.",
+    "currentBDPrice": 2100,
+    "timeLeft": "2 Days left",
+    "bidsCount": 12,
+    "image": "https://i.ibb.co.com/SwJfS9Fm/Bid4-min.png"
+  },
+  {
+    "id": 5,
+    "title": "First Edition 'The Great Gatsby' by F. Scott Fitzgerald",
+    "description": "Rare first edition copy with dust jacket (good condition).",
+    "currentBDPrice": 2750,
+    "timeLeft": "2 Days left",
+    "bidsCount": 18,
+    "image": "https://i.ibb.co.com/6JD2zN4w/Bid5-min.png"
+  },
+  {
+    "id": 6,
+    "title": "Mid-Century Modern Eames Lounge Chair",
+    "description": "Authentic Eames lounge chair — leather and plywood, vintage patina.",
+    "currentBDPrice": 3900,
+    "timeLeft": "62 Days left",
+    "bidsCount": 25,
+    "image": "https://i.ibb.co.com/1tvfK4K8/Bid6-min.png"
+  },
+  {
+    "id": 7,
+    "title": "Banksy Original Screen Print",
+    "description": "Limited edition Banksy screen print, signed and framed.",
+    "currentBDPrice": 2850,
+    "timeLeft": "2 Days left",
+    "bidsCount": 20,
+    "image": "https://i.ibb.co.com/z0RCKCc/Bid7-min.png"
+  }
+]
+
+  
